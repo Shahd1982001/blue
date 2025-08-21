@@ -1,0 +1,23 @@
+name: blue_voice_test
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # تم التصحيح هنا
+  flutter: ">=3.27.1"     # أضيف هذا السطر
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.4.0
+  permission_handler: ^12.0.1
+  speech_to_text: ^7.0.0   # تم تخفيض الإصدار للتتوافق
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0     # تم تخفيض الإصدار
+
+flutter:
+  uses-material-design: true

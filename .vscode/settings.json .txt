@@ -1,0 +1,13 @@
+{
+    "dart.flutterSdkPath": ".fvm/flutter_sdk",
+    "dart.debugSdkLibraries": false,
+    "search.exclude": {
+        "**/.fvm": true
+    },
+    "files.watcherExclude": {
+        "**/.fvm": true
+    },
+    "dart.lineLength": 120,
+    "editor.rulers": [120],
+    "dart.debugExternalPackageLibraries": false
+}
